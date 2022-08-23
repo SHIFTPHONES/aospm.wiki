@@ -42,4 +42,4 @@ m
 
 ### Flash and boot AOSP images
 
-See the device specific link at `Supported devices` above.
+See the device specific link at [`Supported devices`](https://github.com/SHIFTPHONES/aospm/wiki#supported-devices) above.
