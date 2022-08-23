@@ -43,3 +43,8 @@ m
 ### Flash and boot AOSP images
 
 See the device specific link at [`Supported devices`](https://github.com/SHIFTPHONES/aospm/wiki#supported-devices) above.
+
+# TODO
+
+- [ ] include required firmware and blobs automatically
+  - https://gitlab.com/sdm845-mainline/firmware-shift-sdm845/-/tree/aosp/axolotl
